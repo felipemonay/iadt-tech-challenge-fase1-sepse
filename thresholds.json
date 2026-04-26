@@ -1,0 +1,30 @@
+{
+  "default": 0.5,
+  "f2_optimal": 0.5562700033187866,
+  "yellow_alert": {
+    "threshold": 0.19573448598384857,
+    "criterion": "recall_val >= 0.9",
+    "use_case": "triagem - minimiza falsos negativos"
+  },
+  "red_alert": {
+    "threshold": 0.5675950646400452,
+    "criterion": "precision_val >= 0.7",
+    "use_case": "acionamento de equipe - alta confianca"
+  },
+  "test_metrics_at_thresholds": {
+    "yellow": {
+      "recall": 0.6620253164556962,
+      "precision": 0.27863612147043154
+    },
+    "red": {
+      "recall": 0.5607594936708861,
+      "precision": 0.5181286549707602
+    }
+  },
+  "metadata": {
+    "window": "pre_onset_6h",
+    "lead_hours": 6,
+    "split_strategy": "hospital",
+    "test_set": "setB"
+  }
+}

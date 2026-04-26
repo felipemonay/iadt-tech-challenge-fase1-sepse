@@ -1,0 +1,41 @@
+# Cache & ambientes
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.so
+.eggs/
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+
+# Dados (não versionar — baixar via wget/PhysioNet)
+physionet.org/
+*.psv
+patients.parquet
+*.parquet
+
+# Modelos pesados (manter apenas o entregável)
+*.joblib
+*.pkl
+!model_xgb_sepsis.joblib
+
+# Pytest / cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Reports gerados
+reports/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Enunciado do desafio (não faz parte da entrega)
+IADT*.pdf

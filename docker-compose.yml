@@ -1,0 +1,22 @@
+services:
+  api:
+    build:
+      context: .
+      target: serve
+    image: tc-sepse:serve
+    container_name: tc-sepse-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  notebook:
+    build:
+      context: .
+      target: notebook
+    image: tc-sepse:notebook
+    container_name: tc-sepse-notebook
+    ports:
+      - "8888:8888"
+    volumes:
+      - .:/work
+    profiles: ["dev"]
